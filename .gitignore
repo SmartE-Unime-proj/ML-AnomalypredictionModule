@@ -1,0 +1,24 @@
+# Local settings and credentials
+.env
+.env.*
+*.env
+secrets/
+*.pem
+*.key
+
+# Device state
+runtime/
+*.sqlite*
+*.db
+*.db-*
+*.log
+
+# Local development
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.vscode/
+.idea/

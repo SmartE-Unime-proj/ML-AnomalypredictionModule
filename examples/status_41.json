@@ -1,0 +1,40 @@
+{
+  "reported": {
+    "timestamp": "2026-01-01T00:40:00+00:00",
+    "features": {
+      "h_mean": 0.012437316249551428,
+      "h_std": 4.044471109809278,
+      "h_rms": 4.044490233010507,
+      "h_abs_mean": 3.1926386774256184,
+      "h_peak": 16.421231220517686,
+      "h_peak_to_peak": 32.62768470877587,
+      "h_skewness": -0.1311894581403103,
+      "h_kurtosis_pearson": 3.3837898686282863,
+      "h_crest_factor": 4.060148566187681,
+      "h_impulse_factor": 5.143466855998541,
+      "h_spectral_centroid_hz": 1668.155074688413,
+      "h_bandpower_fraction_1": 0.8423101993590066,
+      "h_bandpower_fraction_2": 0.0860397136994868,
+      "h_bandpower_fraction_3": 0.0352092544383179,
+      "h_bandpower_fraction_4": 0.0320912260989561,
+      "h_bandpower_fraction_5": 0.0043496064042327,
+      "v_mean": 0.0011458558613835978,
+      "v_std": 4.56474329864935,
+      "v_rms": 4.564743442467473,
+      "v_abs_mean": 3.8777896544790007,
+      "v_peak": 13.244801096611425,
+      "v_peak_to_peak": 26.225630484176428,
+      "v_skewness": 0.0845997001851863,
+      "v_kurtosis_pearson": 2.1677029052502306,
+      "v_crest_factor": 2.9015433755575852,
+      "v_impulse_factor": 3.415554291686026,
+      "v_spectral_centroid_hz": 1123.5426631596742,
+      "v_bandpower_fraction_1": 0.956432153861731,
+      "v_bandpower_fraction_2": 0.0266181505204578,
+      "v_bandpower_fraction_3": 0.0039341794112651,
+      "v_bandpower_fraction_4": 0.0080705445468502,
+      "v_bandpower_fraction_5": 0.0049449716596958,
+      "hv_correlation": 0.648583099796541
+    }
+  }
+}

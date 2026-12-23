@@ -1,0 +1,6 @@
+# Optional S4T connection. Provide secrets at runtime only.
+services:
+  bearing-sensor:
+    environment:
+      ADMIN_API_KEY: ${ADMIN_API_KEY:?Set an administration key}
+      S4T_AUTH_PROFILES: ${S4T_AUTH_PROFILES:?Supply runtime Keystone and Twin API settings}

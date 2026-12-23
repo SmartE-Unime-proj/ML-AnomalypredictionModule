@@ -1,0 +1,10 @@
+{
+  "properties": {
+    "status": "warming_up",
+    "history_count": 1,
+    "history_required": 20,
+    "model_version": "binary-rf-c1-v1",
+    "decision_threshold": 0.5,
+    "source_timestamp": "2026-01-01T00:00:00+00:00"
+  }
+}

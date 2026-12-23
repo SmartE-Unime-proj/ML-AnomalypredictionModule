@@ -1,0 +1,13 @@
+services:
+  bearing-sensor:
+    build: .
+    image: bearing-ml-api:1.2.1
+    ports:
+      - "127.0.0.1:${SENSOR_PORT:-8000}:8000"
+    environment:
+      STATE_DB: /state/state.sqlite3
+    volumes:
+      - sensor-state:/state
+    restart: unless-stopped
+volumes:
+  sensor-state:

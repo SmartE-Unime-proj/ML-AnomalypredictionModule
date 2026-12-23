@@ -1,0 +1,7 @@
+**
+!requirements.txt
+!app/
+!app/*.py
+!models/
+!models/metadata.json
+!models/model.joblib

@@ -1,0 +1,12 @@
+{
+  "properties": {
+    "status": "ready",
+    "history_count": 20,
+    "history_required": 20,
+    "model_version": "binary-rf-c1-v1",
+    "decision_threshold": 0.5,
+    "prediction": "earlier_life",
+    "late_life_probability": 0.1468923798943695,
+    "source_timestamp": "2026-01-01T00:19:00+00:00"
+  }
+}
